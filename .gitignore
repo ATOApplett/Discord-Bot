@@ -1,0 +1,20 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+.env
+
+# Virtual environment
+venv/
+
+# Databases (contain your users' data)
+bot.db
+elo.db
+*.db
+
+# Python junk
+__pycache__/
+*.pyc
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
